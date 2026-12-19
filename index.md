@@ -33,14 +33,15 @@ permalink: /
 ![Duration](https://img.shields.io/badge/Work%20load-180h%20(6%20ECTS)-blue)<br>
 [![Language](https://img.shields.io/badge/Language-Sessions%20in%20German,%20Materials%20in%20English-blue)](https://fs-ise.github.io/open-source-project/docs/syllabus.html)
 [![Format](https://img.shields.io/badge/Format-Sessions%20on--site%20,%20Group--work%20anywhere-blue)](https://fs-ise.github.io/open-source-project/docs/syllabus.html)<br>
-<!-- ![Offered by: Digital Work at Otto-Friedrich-Universität Bamberg](https://img.shields.io/badge/Offered%20by-%20Digital%20Work%20(Otto--Friedrich--Universit%C3%A4t%20Bamberg)-blue) -->
+<!-- [![Offered by FS/ISE](https://img.shields.io/badge/Offered%20by-FS%2FISE-blue)](https://fs-ise.github.io/handbook/) -->
 [![Evaluations](https://img.shields.io/badge/Rating-★★★★★%20({{ average_of_averages_rounded }}%20/%205)-yellow)](https://fs-ise.github.io/open-source-project/docs/evaluations.html) 
 ![Completion](https://img.shields.io/badge/Enrollment-{{ total_students }}%20students-green)
 [![Peer-Reviewed Quality](https://img.shields.io/badge/Pedagogical%20Foundations-Peer%20Reviewed-green)](https://fs-ise.github.io/open-source-project/docs/syllabus.html#teaching-approach){: target="_blank"}
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-green.svg)
 
 Welcome!
-The Open Source Project is organized by the digital work lab (Prof. Dr. Gerit Wagner) at Otto-Friedrich-Universität Bamberg.
+The Open Source Project is offered by Information Systems Education (FS/ISE, Prof. Dr. Gerit Wagner) at Frankfurt School of Finance & Management.
+It was originally developed by the Digital Work Lab at Otto-Friedrich-Universität Bamberg.
 You can find all information about this project in our [syllabus](docs/syllabus.html).
 
 <!-- 
@@ -62,7 +63,10 @@ If you would like to participate, please attend the introductory session.
 Details regarding registration and topic assignment will be announced during this session.
 We look forward to meeting you!
 
-Sign up for the course on the *Virtual Campus* platform: [![Course Registration](https://img.shields.io/badge/Sign%20up%20-Click%20Here-blue)](https://vc.uni-bamberg.de/course/view.php?id=71962)
+{% assign active_offerings = site.data.course.offerings | where: "status", "active" %}
+{% for offering in active_offerings %}
+Sign up for the course on the *{{ offering.platform }}* platform: [![Course Registration](https://img.shields.io/badge/Sign%20up%20-Click%20Here-blue)]({{offering.registration_url}})
+{% endfor %}
 
 ## Goals
 
@@ -109,7 +113,7 @@ My name is Gerit Wagner, and I am your instructor. I enjoy coding, solving progr
 <img src="assets/gerit_wagner.jpg" alt="Gerit Wagner (Foto: Tim Kipphan)" style="height: 180px; float: left; padding-right: 10px;">
 
 **Gerit Wagner**  
-*Assistant Professor of Information Systems*  
-*Otto-Friedrich-Universität Bamberg*
+*{{ site.data.course.instructor.position }}*  
+*{{ site.data.course.university.name }}*
 
 <br style="clear:both">

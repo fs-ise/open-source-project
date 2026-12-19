@@ -14,11 +14,11 @@ nav_order:  10
 > Your feedback is voluntary and anonymous.
 > There is no risk of disadvantage or negative consequences for you, regardless of the feedback you provide.
 > So please feel free to be open and honest in your responses.
-> Your participation helps us [improve the quality of our courses](https://digital-work-lab.github.io/handbook/docs/10-lab/10_processes/10.01.goals.html){: target="_blank"} (♻️), and we highly value your opinions.
+> Your participation helps us [improve the quality of our courses](https://fs-ise.github.io/handbook/management/statement.html){: target="_blank"} (♻️), and we highly value your opinions.
 > 
 > Thank you for your time and honest feedback!
 
-Results from our regular teaching evaluations are available [here](https://digital-work-lab.github.io/handbook/docs/30-teaching/30_processes/30.21.evaluations.html){: target="_blank"}.
+Results from our regular teaching evaluations are available [here](https://fs-ise.github.io/handbook/teaching/evaluations.html){: target="_blank"}.
 
 {% assign x_axis = "" %}
 {% assign y_ratings = "" %}
@@ -92,7 +92,7 @@ We are delighted to share the feedback from students who have participated in ou
 
 > The support I received throughout the project was particularly good, as was the opportunity to deal with topics that were not previously available at the university, but which can be extremely important for your professional life.
 
-Note: The feedback is translated based on the [evaluations](https://digital-work-lab.github.io/handbook/docs/30-teaching/30_processes/30.21.evaluations.html#prior-evaluations){: target="_blank"}.
+Note: The feedback is translated based on the [evaluations](https://fs-ise.github.io/handbook/teaching/evaluations.html#evaluation-results){: target="_blank"}.
 
 ## How our students continue to be involved
 

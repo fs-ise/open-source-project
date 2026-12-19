@@ -9,7 +9,7 @@ search_exclude: true
 # Teaching notes
 
 {: .info }
-Based on the [pedagogical concept](pedagogy.html). Administrative tasks are [here](https://digital-work-lab.github.io/handbook/docs/30-teaching/32_courses/){: target="_blank"}.
+Based on the [pedagogical concept](pedagogy.html). Administrative tasks are [here](https://fs-ise.github.io/handbook/teaching/course_overview.html){: target="_blank"}.
 
 | **Week** | **Duration** | **Topic**        | **Preparation**                      | **Session Notes**                                          |
 |----------|--------------|------------------|--------------------------------------|------------------------------------------------------------|

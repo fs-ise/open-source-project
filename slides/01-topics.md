@@ -13,8 +13,8 @@ footer: "<a href='https://github.com/fs-ise/open-source-project/issues/new?templ
 ## Topics
 
 Prof. Dr. Gerit Wagner
-Faculty of Information Systems and Applied Computer Sciences
-Otto-Friedrich-Universität Bamberg
+Information Systems Education (FS/ISE)
+Frankfurt School of Finance & Management
 
 ![center width:150px](../assets/qr-open-source-project.png)
 
@@ -23,7 +23,7 @@ Otto-Friedrich-Universität Bamberg
 # Your instructor
 
 - Prof. Dr. Gerit Wagner
-- At Bamberg University since October 2022
+- At Frankfurt School of Finance & Management (previously Assistant Professor at Otto-Friedrich-Universität Bamberg, from October 2022)
 - I have worked with Git, Python, and R since 2014
 - I enjoy coding, solving programming puzzles, and building tools
 - My latest and most significant project: **CoLRev**
@@ -102,7 +102,7 @@ Dates and rooms are available [online](https://fs-ise.github.io/open-source-proj
 You **assign yourself to a group** when you contribute code, following these steps:
 1. **Signal your intent** to contribute by joining the issue discussion on GitHub (in the [issue discussion](https://github.com/CoLRev-Environment/colrev/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22good%20first%20issue%22%20%20label%3Asearch_source), before the **Git session**, for two topics at most).
 2. **Organize your work**, meet potential group members, and select a project leader (in the following sessions). Keep in mind that **no more than 5 people** will be accepted per group.
-3. **Officially sign up for a group** by contributing a non-trivial code part (*). Team members' contributions must be made in separate commits. Select a project lead who sends your GitHub ID together with a link to your code contribution, your student ID, and email address to [gerit.wagner@uni-bamberg.de](mailto:gerit.wagner@uni-bamberg.de).
+3. **Officially sign up for a group** by contributing a non-trivial code part (*). Team members' contributions must be made in separate commits. Select a project lead who sends your GitHub ID together with a link to your code contribution, your student ID, and email address to [g.wagner@fs.de](mailto:g.wagner@fs.de).
 
 This process ensures that **all group members contribute fairly** and typically **a single grade is given for the entire group**. However, if issues arise, it is essential to raise concerns early. We reserve the right to adjust the grading policy as needed, including assigning different grades within the group and awarding a bonus to those who make exceptional contributions.
 
@@ -201,7 +201,7 @@ blockquote {
 
 **Complete the setup**
 
-- Register for the course on the *Virtual Campus* platform: [here](https://fs-ise.github.io/open-source-project/#participate) (password: OSP25#stud)
+- Register for the course on the learning platform: [here](https://fs-ise.github.io/open-source-project/#participate)
 - Create a GitHub account (using your student email address) to use [Codespaces](https://github.com/features/codespaces) in the next sessions
 - Read [how to use Codespaces](https://fs-ise.github.io/open-source-project/docs/week_1_codespaces.html)
 
@@ -226,7 +226,7 @@ blockquote {
 
 # 🛠️ We work hard to improve the course for you
 
-- We run evaluations at the end of each semester and make the results publicly available ([view results](https://digital-work-lab.github.io/handbook/docs/30-teaching/30_processes/30.21.evaluations.html#evaluation-results)).
+- We run evaluations at the end of each semester and make the results publicly available ([view results](https://fs-ise.github.io/handbook/teaching/evaluations.html#evaluation-results)).
 - We document how we implement your feedback and continuously improve the course ([see ongoing updates](https://github.com/fs-ise/open-source-project/issues?q=is%3Aissue%20Evaluation%20)).
 - We invite you to contribute directly to our teaching materials by submitting an issue ♻️ or suggesting edits 🛠️.
 - We actively engage in the pedagogical discourse in Information Systems by sharing teaching tips and inviting feedback from peers:
@@ -257,6 +257,6 @@ We encourage you to share your feedback and suggestions on our teaching material
 
 Your feedback plays a crucial role in helping us align with our core goals of **impact in research, teaching, and practice**. By contributing your suggestions, you help us further our commitment to **rigor**, **openness** and **participation**. Together, we can continuously enhance our work by contributing to **continuous learning** and collaboration across our community.
 
-Visit this <a href="https://digital-work-lab.github.io/handbook/docs/10-lab/10_processes/10.01.goals.html" target="_blank">page</a> to learn more about our goals:  🚀 🛠️ ♻️ 🙏 🧑‍🎓️ .
+Visit this <a href="https://fs-ise.github.io/handbook/management/statement.html" target="_blank">page</a> to learn more about our goals:  🚀 🛠️ ♻️ 🙏 🧑‍🎓️ .
 
 -->

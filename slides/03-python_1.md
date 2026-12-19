@@ -13,8 +13,8 @@ footer: "<a href='https://github.com/fs-ise/open-source-project/issues/new?templ
 ## Introduction to Python (1)
 
 Prof. Dr. Gerit Wagner
-Faculty of Information Systems and Applied Computer Sciences
-Otto-Friedrich-Universität Bamberg
+Information Systems Education (FS/ISE)
+Frankfurt School of Finance & Management
 
 ![center width:150px](../assets/qr-open-source-project.png)
 

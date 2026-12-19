@@ -9,6 +9,11 @@ search_exclude: true
 # Mailings
 {: .no_toc }
 
+{: .info }
+> **Archived templates**
+>
+> These mailings were used for the course offerings at Otto-Friedrich-Universität Bamberg (Virtual Campus posts). They are kept for reference and need to be adapted before reuse.
+
 ## Table of contents
 {: .no_toc .text-delta }
 

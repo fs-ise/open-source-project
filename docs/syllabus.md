@@ -27,7 +27,7 @@ nav_order: 1
 - **Registration**: If you would like to participate, please attend the introductory session. Details regarding registration and topic assignment will be announced during this session.
 - **Prerequisites**: We recommend participating in the project after the 3rd semester. The following courses are required: *Inf-Einf-B Einführung in die Informatik* or *DSG-EiAPS-B Einführung in Algorithmen, Programmierung und Software*, and *DSG-JaP-B Java Programmierung*.
 - **Grades**: Typically one grade per group (exceptions possible).
-- **Contact for administrative questions**: Prof. Dr. Gerit Wagner ( [gerit.wagner (at) uni-bamberg.de](gerit.wagner (at) uni-bamberg.de) )
+- **Contact for administrative questions**: {{ site.data.course.instructor.name }} ( [{{ site.data.course.instructor.email | replace: "@", " (at) " }}](mailto:{{site.data.course.instructor.email}}) )
 - **Questions related to contents**: Please open an issue in the [CoLRev project](https://github.com/CoLRev-Environment/colrev){: target="_blank"} or your own fork and mention `@geritwagner`.
 
 **Summary**
@@ -77,8 +77,8 @@ In this project, I invite you to contribute to one of my most significant packag
 <img src="../assets/gerit_wagner.jpg" alt="Gerit Wagner (Foto: Tim Kipphan)" style="height: 220px; float: left; padding-right: 10px;">
 
 **Gerit Wagner**  
-*Assistant Professor of Information Systems*  
-*Otto-Friedrich-Universität Bamberg*
+*{{ site.data.course.instructor.position }}*  
+*{{ site.data.course.university.name }}*
 
 <br style="clear:both">
 
@@ -230,7 +230,7 @@ possibly a “how to succeed” section
   This hands-on experience not only enhances technical skills but also provides a sense of accomplishment and relevance.
   Additionally, students can add this valuable experience to their CV, showcasing their practical contributions and teamwork skills to potential employers.
 
-- **Transparent evaluation and improvement**: Our [evaluation criteria](syllabus.html#assessment-and-grading-criteria), [course evaluations](https://digital-work-lab.github.io/handbook/docs/30-teaching/30_processes/30.21.evaluations.html#prior-evaluations){: target="_blank"} and [improvement efforts](https://digital-work-lab.github.io/handbook/docs/30-teaching/30_processes/30.22.improvements.html){: target="_blank"} are documented transparently.
+- **Transparent evaluation and improvement**: Our [evaluation criteria](syllabus.html#assessment-and-grading-criteria), [course evaluations](https://fs-ise.github.io/handbook/teaching/evaluations.html#evaluation-results){: target="_blank"} and [improvement efforts](https://fs-ise.github.io/handbook/teaching/improvements.html){: target="_blank"} are documented transparently.
   This ensures that students understand how their work is evaluated and how the course progresses based on feedback and ongoing refinement efforts.
   In addition, we develop peer-reviewed teaching materials to solicit feedback from educators outside our program.
 

@@ -1,0 +1,29 @@
+# Central course metadata (single source of truth).
+# Follows the schema of https://github.com/fs-ise/teaching-repository-template
+# Jekyll reads this file through the symlink _data/course.yml (site.data.course).
+course:
+  id: osp
+  title: Open Source Project
+  short_title: OSP
+  level: Bachelor
+  credits: 6
+repository:
+  organization: fs-ise
+  name: open-source-project
+  url: https://github.com/fs-ise/open-source-project
+instructor:
+  name: Prof. Dr. Gerit Wagner
+  name_no_title: Gerit Wagner
+  position: Professor of Information Systems
+  url: https://www.frankfurt-school.de/en/research-and-faculty/faculty/faculty-directory/gerit-wagner
+  email: g.wagner@fs.de
+university:
+  name: Frankfurt School of Finance & Management
+# Course rooms on learning platforms (one entry per offering).
+# Only offerings with status "active" are linked on the website (index.md, "Participate").
+offerings:
+  - institution: Otto-Friedrich-Universität Bamberg
+    platform: Virtual Campus
+    # TODO: set the VC course ID (index.md used id=71962; the handbook record teaching/courses/2025-SoSe-OSP.md lists id=71961)
+    registration_url: https://vc.uni-bamberg.de/course/view.php?id=VC_COURSE_ID
+    status: archived
