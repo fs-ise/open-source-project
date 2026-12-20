@@ -1,0 +1,18 @@
+<section id="$idprefix$title-slide" $for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
+  <h1 class="title">$title$</h1>
+$if(subtitle)$
+  <p class="subtitle">$subtitle$</p>
+$endif$
+$if(author)$
+  <p class="author">$for(author)$$author$$sep$, $endfor$</p>
+$endif$
+$if(institute)$
+  <p class="institute">$for(institute)$$institute$$sep$<br>$endfor$</p>
+$endif$
+$if(date)$
+  <p class="date">$date$</p>
+$endif$
+$if(qr-code)$
+  <img class="title-qr" src="$qr-code$" alt="QR code linking to the course website">
+$endif$
+</section>

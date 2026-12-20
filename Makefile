@@ -1,6 +1,5 @@
-UID := $(shell id -u)
-GID := $(shell id -g)
-LANG := "en_CA.UTF-8"
+QUARTO ?= quarto
+PYTHON ?= python3
 
 LATEX_REF_DOC = --template /assets/basic.tex
 
@@ -10,18 +9,46 @@ PANDOC_CALL = docker run --rm \
 	--user $(shell id -u):$(shell id -g) \
 	pandoc/ubuntu-latex
 
-SLIDES_LIST := $(patsubst slides/%.md,%,$(wildcard slides/[0-9][0-9]*.md))
+SRC_SLIDES_DIR := slides
+OUT_DIR := _site
+SLIDES_DIR := $(OUT_DIR)/slides
+SLIDES_QMD := $(shell find $(SRC_SLIDES_DIR) -type f -name '*.qmd' 2>/dev/null)
+SLIDES_HTML := $(patsubst $(SRC_SLIDES_DIR)/%.qmd,$(SLIDES_DIR)/%.html,$(SLIDES_QMD))
+SLIDES_PDF := $(SLIDES_HTML:.html=.pdf)
 
-# Define a rule to build all slides
-slides: lecture_slides lecture_slides_pdfs
+.PHONY: help site-fast site pdfs output-pdfs all test clean
 
-lecture_slides: $(addprefix output/,$(addsuffix .html,$(SLIDES_LIST)))
+help:
+	@echo "Targets: site, pdfs, all, test, clean"
 
-lecture_slides_pdfs: $(addprefix output/,$(addsuffix .pdf,$(SLIDES_LIST)))
+# --- Website and slides (Quarto) ---
 
-# Define a pattern rule for building a slide
-output/%.html: slides/%.md assets/template/theme.css
-	docker run --rm --init -v "$(PWD)":/home/marp/app/ -e LANG=${LANG} -e MARP_USER="${UID}:${GID}" marpteam/marp-cli:v3.4.0 $< --theme-set assets/template/theme.css --html --allow-local-files -o $@
+site-fast:
+	$(QUARTO) render --no-clean
 
-output/%.pdf: slides/%.md assets/template/theme.css
-	docker run --rm --init -v "$(shell pwd)":/home/marp/app/ -v "$(shell pwd)/assets":/home/marp/app/assets -v "$(shell pwd)/assets":/home/marp/app/assets -e LANG=$(LANG) -e MARP_USER=$(shell id -u):$(shell id -g) marpteam/marp-cli:v3.4.0 /home/marp/app/$< --theme-set /home/marp/app/assets/template/theme.css --pdf --allow-local-files -o /home/marp/app/$@
+site: site-fast
+
+# One command to build everything (site + slide PDFs)
+all: site output-pdfs
+
+test:
+	$(PYTHON) -m unittest discover -s tests
+
+clean:
+	rm -rf $(OUT_DIR) _freeze _pdf-tmp .quarto
+
+# --- Slide PDFs (Decktape; from fs-ise/teaching-repository-template) ---
+
+pdfs: $(SLIDES_PDF)
+
+$(SLIDES_DIR)/%.pdf: $(SRC_SLIDES_DIR)/%.qmd _quarto.yml scripts/decktape.sh
+	@mkdir -p $(SLIDES_DIR)
+	$(QUARTO) render $< --profile pdf --output-dir $(abspath _pdf-tmp)
+	@mv _pdf-tmp/slides/$*.html $(SLIDES_DIR)/$*-pdf.html
+	@python3 -m http.server 8000 --directory _site >/tmp/quarto-template-http.log 2>&1 & echo $$! > .server.pid
+	@sleep 2; ./scripts/decktape.sh "http://localhost:8000/slides/$*-pdf.html" "$@"; status=$$?; kill $$(cat .server.pid); rm -f .server.pid $(SLIDES_DIR)/$*-pdf.html; rm -rf _pdf-tmp; exit $$status
+
+# PDFs under the former Marp URLs (output/*.pdf); the HTML redirects are in output/
+output-pdfs: pdfs
+	mkdir -p $(OUT_DIR)/output
+	cp $(SLIDES_PDF) $(OUT_DIR)/output/

@@ -1,0 +1,137 @@
+project:
+  type: website
+  output-dir: _site
+  execute-dir: project
+  render:
+    - index.qmd
+    - docs/*.qmd
+    - slides/*.qmd
+    - assets/evaluation/evaluation_sheet.md
+  resources:
+    - assets/
+    - favicon.ico
+    - docs/cheatsheet_*.md
+    - docs/rec_dict.patch
+    # Redirects from the former Marp slide URLs (output/*.html) to slides/*.html
+    - output/
+
+metadata-files:
+  - course.yml
+
+execute:
+  freeze: auto
+
+website:
+  title: "The Open Source Project"
+  site-url: https://fs-ise.github.io/open-source-project/
+  repo-url: https://github.com/fs-ise/open-source-project
+  repo-actions: [edit, issue]
+  favicon: favicon.ico
+  sidebar:
+    logo: assets/open-source-project.png
+    logo-alt: "The Open Source Project"
+    style: docked
+    search: true
+    tools:
+      - icon: github
+        href: https://github.com/fs-ise/open-source-project
+        text: Repository
+      - icon: lightbulb
+        href: https://github.com/fs-ise/open-source-project/blob/main/CONTRIBUTING.md
+        text: Improvement
+    contents:
+      - text: Home
+        href: index.qmd
+      - text: Syllabus
+        href: docs/syllabus.qmd
+      - section: "Week 1: Topics"
+        href: docs/week_1_topic.qmd
+        contents:
+          - text: Codespaces
+            href: docs/week_1_codespaces.qmd
+          - text: Setup check
+            href: docs/week_1_setup.qmd
+      - section: "Week 2: Git"
+        href: docs/week_2_git.qmd
+        contents:
+          - text: Git branching
+            href: docs/week_2_git_notebook_branching.qmd
+          - text: Git committing
+            href: docs/week_2_git_notebook_committing.qmd
+          - text: Git collaborating
+            href: docs/week_2_git_notebook_collaboration.qmd
+          - text: Git merge conflicts
+            href: docs/week_2_git_notebook_merge_conflict.qmd
+          - text: Git Resources
+            href: docs/week_2_git_resources.qmd
+      - section: "Week 3: Python"
+        href: docs/week_3_python.qmd
+        contents:
+          - text: Python session 1
+            href: docs/week_3_python_notebook_1.qmd
+          - text: Python session 2
+            href: docs/week_3_python_notebook_2.qmd
+          - text: Python session 3
+            href: docs/week_3_python_notebook_3.qmd
+          - text: Resources
+            href: docs/week_3_resources.qmd
+      - text: "Week 5: Best practices"
+        href: docs/week_5_best_practices.qmd
+      - text: "Week 6-11: Group work"
+        href: docs/week_6-11_group_work.qmd
+      - text: "Week 12: Code review"
+        href: docs/week_12_code_review.qmd
+      - text: "Week 13: Completion"
+        href: docs/week_13_completion.qmd
+      - text: Evaluations
+        href: docs/evaluations.qmd
+      - text: Hall of Fame
+        href: docs/hall_of_fame.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    link-external-newwindow: true
+    # Keep image URLs without file extension (e.g., shields.io badges) unchanged
+    default-image-extension: ""
+    css: assets/styles.css
+    include-after-body: assets/repo-actions-bottom.html
+    grid:
+      sidebar-width: 280px
+      body-width: 1000px
+      margin-width: 280px
+      gutter-width: 1.5rem
+
+format-links: false
+
+filters:
+  - custom-callout
+
+# Callout types and colors carried over from the former Jekyll configuration (_config.yml).
+custom-callout:
+  info:
+    title: "Info"
+    icon: true
+    icon-symbol: "ℹ️"
+    color: "#e7af06"
+  objective:
+    title: "Learning objective"
+    icon: true
+    icon-symbol: "🎯"
+    color: "#2869e6"
+  deliverable:
+    title: "Deliverable"
+    icon: true
+    icon-symbol: "📦"
+    color: "#e7af06"
+  feedback:
+    title: "Student feedback"
+    icon: true
+    icon-symbol: "💬"
+    color: "#2869e6"
+  see_also:
+    title: "See also"
+    icon: true
+    icon-symbol: "🔗"
+    color: "#41d693"

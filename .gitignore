@@ -1,2 +1,15 @@
-output
 session_6_presentations/evaluation_project
+
+# Quarto / Python (from fs-ise/teaching-repository-template)
+_site/
+_freeze/
+.quarto/
+_pdf-tmp/
+.server.pid
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+**/*.quarto_ipynb
+
+/.quarto/

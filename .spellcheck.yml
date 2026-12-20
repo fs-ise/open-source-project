@@ -9,6 +9,15 @@ matrix:
       output: wordlist.dic
       encoding: utf-8
     pipeline:
+      - pyspelling.filters.context:
+          context_visible_first: true
+          delimiters:
+            # Quarto fenced div markers (e.g., ::: {.callout-warning})
+            - open: '(?m)^:::'
+              close: '$'
+            # Citations (e.g., [@WagnerThurner2025; @ThurnerWagner2026])
+            - open: '\[@'
+              close: '\]'
       - pyspelling.filters.markdown:
           markdown_extensions:
             - markdown.extensions.extra
@@ -24,6 +33,9 @@ matrix:
             - 'htmlcontent'
     sources:
       - '*.md'
+      - '*.qmd'
       - 'docs/**/*.md'
+      - 'docs/**/*.qmd'
       - 'slides/**/*.md'
+      - 'slides/**/*.qmd'
       - 'teaching_notes/**/*.md'

@@ -1,10 +1,12 @@
 # Central course metadata (single source of truth).
 # Follows the schema of https://github.com/fs-ise/teaching-repository-template
-# Jekyll reads this file through the symlink _data/course.yml (site.data.course).
+# Quarto loads this file as metadata (_quarto.yml: metadata-files), and the
+# scripts in scripts/ read it to render the session table, badges, and charts.
 course:
   id: osp
   title: Open Source Project
   short_title: OSP
+  semester: 2025-WiSe
   level: Bachelor
   credits: 6
 repository:
@@ -20,10 +22,120 @@ instructor:
 university:
   name: Frankfurt School of Finance & Management
 # Course rooms on learning platforms (one entry per offering).
-# Only offerings with status "active" are linked on the website (index.md, "Participate").
+# Only offerings with status "active" are linked on the website (index.qmd, "Participate").
 offerings:
   - institution: Otto-Friedrich-Universität Bamberg
     platform: Virtual Campus
     # TODO: set the VC course ID (index.md used id=71962; the handbook record teaching/courses/2025-SoSe-OSP.md lists id=71961)
     registration_url: https://vc.uni-bamberg.de/course/view.php?id=VC_COURSE_ID
     status: archived
+# Sessions of the current semester (rendered by scripts/session_overview.py).
+events:
+  - session_id: week-01-topics
+    type: session
+    title: "Week 1: Finding the topic"
+    date: 2025-10-13
+    start: '10:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_1_topic.html
+      - type: slides
+        path: slides/01-topics.html
+  - session_id: week-02-git
+    type: session
+    title: "Week 2: Introduction to Git"
+    date: 2025-10-17
+    start: '08:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_2_git.html
+      - type: slides
+        path: slides/02-git.html
+  - session_id: week-03-python-1
+    type: session
+    title: "Week 3: Introduction to Python (I)"
+    date: 2025-10-20
+    start: '08:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_3_python.html
+      - type: slides
+        path: slides/03-python_1.html
+  - session_id: week-03-python-2
+    type: session
+    title: "Week 3: Introduction to Python (II)"
+    date: 2025-10-24
+    start: '08:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_3_python.html
+      - type: slides
+        path: slides/04-python_2.html
+  - session_id: week-04-python-3
+    type: session
+    title: "Week 4: Introduction to Python (III)"
+    date: 2025-11-04
+    start: '08:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_3_python.html
+      - type: slides
+        path: slides/05-python_3.html
+  - session_id: week-05-best-practices
+    type: session
+    title: "Week 5: Best practices"
+    date: 2025-11-21
+    start: '10:00'
+    end: '12:00'
+    location: WE5/01.003
+    materials:
+      - type: details
+        path: docs/week_5_best_practices.html
+      - type: slides
+        path: slides/06-best_practice.html
+  - session_id: week-06-11-group-work
+    type: group work
+    title: "Weeks 6–11: Group work with hacking sessions"
+    date: On demand
+    location: WE5 01.081
+    materials:
+      - type: details
+        path: docs/week_6-11_group_work.html
+  - session_id: week-12-code-review
+    type: code review
+    title: "Week 12: Code review session"
+    date: 2026-01-12
+    location: WE5/1.094
+    materials:
+      - type: details
+        path: docs/week_12_code_review.html
+      - type: slides
+        path: slides/07-code_review.html
+# Teaching evaluations of past semesters (badges on index.qmd, charts on docs/evaluations.qmd).
+semesters:
+  - id: 1
+    name: SuSe 2023
+    participants: 14
+    evaluation_average: 4.4
+  - id: 2
+    name: WiSe 2023/24
+    participants: 3
+    evaluation_average: 4.3
+  - id: 3
+    name: SuSe 2024
+    participants: 12
+    evaluation_average: 4.9
+  - id: 4
+    name: WiSe 2024/25
+    participants: 5
+    evaluation_average: 4.9

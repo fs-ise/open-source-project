@@ -1,0 +1,49 @@
+format:
+  revealjs:
+    author: "Prof. Dr. Gerit Wagner"
+    institute:
+      - "Information Systems Education (FS/ISE)"
+      - "Frankfurt School of Finance & Management"
+    qr-code: ../assets/qr-open-source-project.png
+    theme: [default, ../assets/reveal.scss]
+    include-after-body: ../assets/reveal-frankfurt.html
+    width: 1600
+    height: 900
+    lazy-load: true
+    slide-number: true
+    include-before-body: ../assets/header.html
+    template-partials:
+      - ../assets/title-slide.html
+    css:
+      - ../assets/frankfurt.css
+      - ../assets/slides.css
+    filters:
+      - ../assets/inline-svg-no-embed.lua
+    auto-stretch: false
+    slide-level: 2
+    title-slide-attributes:
+      data-state: "hide-menubar"
+    center: false
+    section-divs: true
+    simplemenu:
+      barhtml:
+        header: ""
+        footer: "<div class='menubar'><ul class='menu'></ul><div class='slide-number'></div></div>"
+      scale: 0.67
+    mermaid:
+      theme: default
+    chalkboard:
+      theme: whiteboard
+      boardmarker-width: 5
+      buttons: false
+    preview-links: auto
+
+revealjs-plugins:
+  - simplemenu
+
+# Citations on slides (scoped to the slides: docs pages contain @username mentions)
+bibliography: ../references.bib
+csl: ../assets/apa.csl
+
+resources:
+  - ../assets/reveal-frankfurt.js

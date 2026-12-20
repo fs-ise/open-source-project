@@ -7,7 +7,7 @@
 [![Offered by FS/ISE](https://img.shields.io/badge/Offered%20by-FS%2FISE-blue)](https://fs-ise.github.io/handbook/)
 [![Spelling Check](https://github.com/fs-ise/open-source-project/actions/workflows/spelling.yml/badge.svg)](https://github.com/fs-ise/open-source-project/actions)
 ![Links Fix](https://github.com/fs-ise/open-source-project/actions/workflows/links_fix.yml/badge.svg)
-![Documentation Status](https://img.shields.io/github/actions/workflow/status/fs-ise/open-source-project/pages.yml?label=documentation)
+![Documentation Status](https://img.shields.io/github/actions/workflow/status/fs-ise/open-source-project/publish.yml?label=documentation)
 ![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-green.svg)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.13871275-blue)](https://doi.org/10.5281/zenodo.13871275)<br>
 [![DOI](https://jose.theoj.org/papers/10.21105/jose.00292/status.svg)](https://doi.org/10.21105/jose.00292)

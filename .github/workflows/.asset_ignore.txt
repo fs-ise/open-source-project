@@ -13,12 +13,10 @@ assets/QR-VC.png
 assets/python-data-script-package.pptx
 assets/iconmonstr-pencil-lined.svg
 assets/iconmonstr-clipboard-5.svg
-assets/template/background.jpg
 assets/sources-of-errors.pptx
 assets/git-remote-branch.pptx
 assets/evaluation/072022_Bewertungssheet_Final Pitch.xlsx
 assets/open-source-project.png
-assets/template/theme.css
 assets/logo-1.png
 assets/logo-2.png
 assets/logo-3.png

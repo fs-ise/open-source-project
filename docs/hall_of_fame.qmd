@@ -1,0 +1,46 @@
+---
+title: "Hall of fame"
+---
+
+On this page, we celebrate the accomplishments of our students 🎉 🍾 🎈
+
+Student contributors to the Open Source Project [CoLRev](https://github.com/CoLRev-Environment/colrev) with the following GitHub accounts:
+
+- dengdenglele
+- MalouSchmidt
+- ThomasFleischmann
+- ossendorfluca
+- AntonFrisch
+- RobertAhr
+- Cohen2000
+- Janus678
+- einfachjessi
+- katharinaernst
+- frxdericz
+- mhlbrsimon
+- DjogoF
+- LuminousLynx
+- Peteer98
+- LouisLangenhan
+- user123projekt
+- koljarinne
+- k-schnickmann
+- edensarrival
+- U1TIM4T3
+- annaglr
+- 0xmtyset
+- tobiaspffl
+- CelinaSchwarz
+- QuynhMaiNguyen
+- pmao0907
+- MingxinJiang
+- JohannesDiel
+- julialopezmarti
+- olgagirona
+- komashevska
+- trathienphuc-tran
+- ammar-uni
+- Lea-Chaoui
+- ChloeT17
+
+See a complete overview of [contributors](https://github.com/CoLRev-Environment/colrev/graphs/contributors).

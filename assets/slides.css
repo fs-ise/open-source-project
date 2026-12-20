@@ -1,0 +1,31 @@
+/* Course-specific slide styles (carried over from the former Marp decks) */
+
+/* Blockquotes are used as footnotes on the slides (formerly <style> blocks in the Marp decks) */
+.reveal blockquote {
+  font-size: 60%;
+  margin-top: auto;
+}
+
+/* Compact reference lists on content slides (citeproc output in ::: {#refs}) */
+.reveal .slides #refs {
+  margin-top: 0.3em;
+  margin-bottom: 0.9em;
+  margin-left: 4em;
+}
+
+.reveal .slides #refs .csl-entry {
+  font-size: 0.6em;
+  margin: 0.5em 0;
+}
+
+/* Title slide: institute and QR code to the course website */
+.reveal section#title-slide .institute {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: 0.2em;
+}
+
+.reveal section#title-slide .title-qr {
+  width: 150px;
+  margin-top: 1em;
+}
